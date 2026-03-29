@@ -1,6 +1,6 @@
-# Nano Slovakia
+# Nano Slovakia | Nano Surface Protection
 
-Professional nano surface protection solutions.
+Advanced nano coatings for glass, metal, stone and solar panels. Hydrophobic and self-cleaning protection.
 
 ## Services
 - Glass nano coating
@@ -17,4 +17,4 @@ Professional nano surface protection solutions.
 ## About
 Nano Slovakia specializes in advanced nanotechnology coatings that protect surfaces and reduce maintenance.
 
-🌐 https://www.nanoslovakia.sk
+🌐 [Nano surface protection solutions](https://www.nanoslovakia.sk)
