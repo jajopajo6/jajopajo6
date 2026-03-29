@@ -18,3 +18,7 @@ Advanced nano coatings for glass, metal, stone and solar panels. Hydrophobic and
 Nano Slovakia specializes in advanced nanotechnology coatings that protect surfaces and reduce maintenance.
 
 🌐 [Nano surface protection solutions](https://www.nanoslovakia.sk)
+## Related nano coating articles
+
+- [Nano surface protection guide](https://jajopajo6.github.io/nano-surface-protection-guide/)
+- [Nano coating for glass benefits](https://jajopajo6.github.io/nano-coating-glass-benefits/)
