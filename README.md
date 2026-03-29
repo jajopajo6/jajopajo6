@@ -1,16 +1,20 @@
-## Hi there 👋
+# Nano Slovakia
 
-<!--
-**jajopajo6/jajopajo6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional nano surface protection solutions.
 
-Here are some ideas to get you started:
+## Services
+- Glass nano coating
+- Metal protection
+- Stone & ceramic protection
+- Solar panel nano coating
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Benefits
+- Hydrophobic effect
+- Self-cleaning surfaces
+- Protection against dirt & water
+- Longer lifespan
+
+## About
+Nano Slovakia specializes in advanced nanotechnology coatings that protect surfaces and reduce maintenance.
+
+🌐 https://www.nanoslovakia.sk
